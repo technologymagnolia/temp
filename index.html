@@ -1,2 +1,213 @@
-<h1>Website Under Maintenance</h1>
-<p>We’ll be back soon.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magnolia Community Health - Maintenance</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      height:100vh;
+      overflow:hidden;
+      background:linear-gradient(-45deg,#0f172a,#1e293b,#0ea5e9,#0f172a);
+      background-size:400% 400%;
+      animation:bgAnimation 15s ease infinite;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      position:relative;
+      color:white;
+    }
+
+    @keyframes bgAnimation{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    .particles span{
+      position:absolute;
+      width:12px;
+      height:12px;
+      background:rgba(255,255,255,0.2);
+      border-radius:50%;
+      animation:float 15s linear infinite;
+      bottom:-50px;
+    }
+
+    .particles span:nth-child(1){left:10%;animation-duration:12s;}
+    .particles span:nth-child(2){left:20%;animation-duration:18s;}
+    .particles span:nth-child(3){left:35%;animation-duration:10s;}
+    .particles span:nth-child(4){left:50%;animation-duration:20s;}
+    .particles span:nth-child(5){left:65%;animation-duration:14s;}
+    .particles span:nth-child(6){left:80%;animation-duration:17s;}
+    .particles span:nth-child(7){left:90%;animation-duration:11s;}
+
+    @keyframes float{
+      0%{
+        transform:translateY(0) scale(0);
+        opacity:0;
+      }
+      50%{
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-110vh) scale(1.5);
+        opacity:0;
+      }
+    }
+
+    .container{
+      width:90%;
+      max-width:700px;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(18px);
+      border:1px solid rgba(255,255,255,0.15);
+      border-radius:24px;
+      padding:60px 40px;
+      text-align:center;
+      box-shadow:0 20px 50px rgba(0,0,0,0.35);
+      animation:fadeIn 1.5s ease;
+      z-index:2;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .logo{
+      width:110px;
+      margin-bottom:25px;
+      animation:pulse 3s infinite;
+    }
+
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.05);}
+      100%{transform:scale(1);}
+    }
+
+    h1{
+      font-size:52px;
+      margin-bottom:20px;
+      font-weight:700;
+      line-height:1.2;
+    }
+
+    h1 span{
+      color:#7dd3fc;
+    }
+
+    p{
+      font-size:18px;
+      line-height:1.8;
+      color:#e2e8f0;
+      margin-bottom:35px;
+    }
+
+    .loader{
+      width:70px;
+      height:70px;
+      border:5px solid rgba(255,255,255,0.2);
+      border-top:5px solid #7dd3fc;
+      border-radius:50%;
+      margin:0 auto 30px;
+      animation:spin 1s linear infinite;
+    }
+
+    @keyframes spin{
+      100%{
+        transform:rotate(360deg);
+      }
+    }
+
+    .contact{
+      margin-top:25px;
+      font-size:15px;
+      color:#cbd5e1;
+    }
+
+    .contact a{
+      color:#7dd3fc;
+      text-decoration:none;
+    }
+
+    .footer{
+      margin-top:30px;
+      font-size:13px;
+      opacity:0.7;
+    }
+
+    @media(max-width:768px){
+      h1{
+        font-size:36px;
+      }
+
+      p{
+        font-size:16px;
+      }
+
+      .container{
+        padding:40px 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="particles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="container">
+
+    <!-- Replace with your logo -->
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" class="logo" alt="Logo">
+
+    <div class="loader"></div>
+
+    <h1>Website <span>Under Maintenance</span></h1>
+
+    <p>
+      We are currently upgrading our platform to serve you better.
+      Our team is working hard to bring the new experience online soon.
+    </p>
+
+    <div class="contact">
+      Need assistance? Contact us at <br><br>
+      <a href="mailto:healthcheck@magnoliacommunityhealth.com">
+        healthcheck@magnoliacommunityhealth.com
+      </a>
+    </div>
+
+    <div class="footer">
+      © 2026 Magnolia Community Health. All Rights Reserved.
+    </div>
+
+  </div>
+
+</body>
+</html>
